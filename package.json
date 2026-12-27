@@ -1,0 +1,25 @@
+{
+  "name": "pi-link-escape",
+  "version": "0.1.0",
+  "description": "Rewrite WSL file:// and relative local Markdown links into Windows Terminal-openable file:// URIs before Pi renders them.",
+  "type": "module",
+  "main": "./index.ts",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "wsl",
+    "windows-terminal",
+    "hyperlink"
+  ],
+  "scripts": {
+    "test": "node --test index.test.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
